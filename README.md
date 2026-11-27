@@ -86,5 +86,7 @@ credits. Review and use downloaded results in your own workflow.
 
 ## License
 
-The plugin manifest declares `Proprietary`. Publishing these files does not
-change the license of Designkit or its services.
+The plugin configuration, Skills, and documentation in this repository are
+licensed under the [MIT License](LICENSE). Designkit's logo (`assets/logo.png`)
+and trademarks are reserved. Access to Designkit and its hosted services is
+subject to the [Designkit Terms of Service](https://www.designkit.com/terms-of-service).
