@@ -10,7 +10,7 @@ Identify whether the user wants a single poster, ad variants, an educational car
 - **Carousel or series:** Capture the topic, approved source material, platform, copy language, number of images, and relationship between cover, content pages, and closing action. The website carousel form starts with six images, but do not impose six on every request. Keep one idea per panel and the requested order.
 - **Makeover or recreation:** Use the uploaded original or a previously generated room. Preserve the requested information and assets while changing only the intended layout or style. Clarify an ambiguous source before modifying anything.
 
-Use the user's supplied brand direction. Where the creative brief is already complete, proceed with generation instead of requiring another approval ceremony. Keep any proposed assumptions short and relevant.
+Use the user's supplied brand direction. A complete brief skips only redundant creative planning. Before uploading files or calling creation, revision or export tools, show the brief, parameters, target `room_id` for revisions, local files and upload destination, attachment URLs, export mode if applicable and possible Designkit credit use. Wait for explicit user confirmation. Combine listed uploads and the exact task in one confirmation. Keep any proposed assumptions short and relevant.
 
 ## Create and adapt
 

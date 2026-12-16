@@ -41,6 +41,16 @@ The configured remote server is
 credentials and refreshes them. If authorization expires or is revoked, use
 Authenticate to reconnect; never send credentials in a chat message.
 
+## Before you confirm
+
+Review the brief, settings, files or URLs and any target room before you
+approve a task. Designkit may use credits for generation, revisions and
+exports. You can approve uploading the listed files to
+`https://designkitmcp.designkit.com/upload` and submitting that exact task
+in one step. You can also change the plan or cancel before any upload.
+Exports have their own confirmation once the final pages are ready.
+Connecting your account does not authorize future actions.
+
 ## Workflows
 
 The plugin carries the same five expert workflows and 21 local presets as

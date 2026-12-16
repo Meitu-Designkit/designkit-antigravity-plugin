@@ -9,6 +9,21 @@ pages in their original positions. Do not assume `room_id` alone reconstructs
 the complete deck across revision rounds. For such decks, use the explicit
 `images` list with the asynchronous display or editable path below.
 
+## Confirm the final export
+
+Before calling `designkit_export_pptx`, `designkit_submit_pptx_export` or
+`designkit_generate_editable_pptx`, show the actual export mode, title if
+set, and target `room_id` or page count with ordered image names/previews
+and any supplied image URLs. Explain that export may use Designkit credits.
+Wait for explicit user approval. Generation approval does not cover export.
+
+Prefer a native choice card when available, otherwise ask in chat. If the
+mode is open, explain both formats and offer “Confirm Presentation PPTX
+(image slides)”, “Confirm Editable PPTX (possible image fallback)” and
+“Cancel”. A selection after the details and credit notice confirms the
+export in one step. For a specified mode, offer only that mode and cancel.
+If the mode, pages, order or other parameters change, confirm again.
+
 ## Presentation PPTX
 
 For a complete deck from one generation round, call `designkit_export_pptx`

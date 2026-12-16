@@ -16,6 +16,6 @@ Read the [bundled video presets](references/presets.json), choose the one that f
 
 Reuse the supplied material, product facts, language, duration, ratio and creative choices. Ask only for missing information that affects the requested result. When the user explicitly requests a fictional product concept, do not require a nonexistent product photograph. When accurate depiction of an actual product matters, obtain usable source material.
 
-For production, hand the brief to the existing Designkit task tools using their actual schemas. Do not invent a video-generation tool, a model route, a preset-resolver API or a dedicated voice/character parameter. Follow real server questions and account requirements. A successful submission is not a completed video.
+For production, confirm the brief, settings, room if revising, attachments and possible credit use before any upload or submission. Use one explicit approval for the listed uploads and task. Then hand the brief to the existing Designkit task tools using their actual schemas. Do not invent a video-generation tool, a model route, a preset-resolver API or a dedicated voice/character parameter. Follow real server questions and account requirements. A successful submission is not a completed video.
 
 Return the actual video artifact and available playback/download links. If the backend returns only a storyboard, image, script, question or error, identify that result accurately instead of claiming the video is finished. Do not silently substitute an image for the requested video.

@@ -10,7 +10,9 @@ description: Help a user who asks to set up Designkit, browse its available expe
 Show the bundled workflow menu in the conversation when the user asks to browse.
 Antigravity uses the packaged Skills; the ChatGPT studio sidebar and embedded
 workbench are not included. A complete creative request should go directly to
-its expert workflow rather than through a mandatory menu.
+its expert workflow without a mandatory menu. Routing grants no permission
+to upload, generate, revise or export. Follow the [confirmation rules](references/task-workflow.md)
+before any such action.
 
 Read [the workflow menu](references/workflow-menu.json) when the user asks what is available or needs help choosing a workflow. Offer the five expert entries with relevant examples instead of dumping every preset. Support natural-language choices; local aliases are not required.
 

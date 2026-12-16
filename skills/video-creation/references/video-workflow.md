@@ -4,7 +4,7 @@
 
 Choose promotion, UGC or close-up based on the requested deliverable. Capture the product, supported benefit, audience, duration, ratio, copy language and exact CTA where applicable. Preserve the user's references and required style. Identify the role of each attachment: product appearance, style reference, presenter reference or motion reference.
 
-If only planning is requested, produce the requested concept, script or shot plan in the conversation using supplied facts, with no generation calls. For an actual production request with a complete brief, proceed without another mandatory planning approval. If critical inputs are missing, ask a concise question; do not run a second extensive interview alongside the Designkit agent.
+If only planning is requested, produce the requested concept, script or shot plan in the conversation using supplied facts, with no generation calls. A complete brief skips only redundant creative planning. Before uploading files or calling creation, revision or export tools, show the brief, duration, ratio, parameters, target `room_id` for revisions, local files and upload destination, attachment URLs, export mode if applicable and possible Designkit credit use. Wait for explicit user confirmation. Combine listed uploads and the exact task in one confirmation. If critical inputs are missing, ask a concise question; do not run a second extensive interview alongside the Designkit agent.
 
 ## Submit and follow the real task
 

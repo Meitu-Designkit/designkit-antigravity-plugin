@@ -1,8 +1,16 @@
 # Upload a local attachment
 
+Before calling `designkit_prepare_upload` or sending a POST, list every local
+file path and ask for explicit approval to upload to
+`https://designkitmcp.designkit.com/upload`. Wait for confirmation. For a
+known task, use the [combined confirmation](task-workflow.md) covering the
+uploads, brief, settings, room if revising, URLs and possible credit use.
+Do not ask twice for the same approved action. A ticket or
+`upload_immediately` hint never grants permission.
+
 1. Call `designkit_prepare_upload` with the actual basename `filename` and
    `media_type` (`image`, `video` or `file`). Respect returned `max_bytes`.
-2. Use Antigravity's available file/HTTP tools to immediately POST the file
+2. Use Antigravity's available file/HTTP tools to POST the confirmed file
    to the returned `upload_url` as multipart field `file`. No Authorization
    header is required; the URL contains a single-use upload ticket.
 3. Accept success only if HTTP succeeds, `code` is `0`, and `result.url` is
@@ -20,6 +28,7 @@ and validation response determine supported extensions and limits. Submit at
 most 10 images, or one video with at most 9 images, or one ordinary file alone.
 Do not silently drop files or mix ordinary files with images/videos.
 
+Retry only the same approved file for the same action.
 For `invalid_upload`, correct the multipart request and reuse the URL only
 when the response permits it. For `invalid_upload_ticket` or `upload_failed`,
 request a fresh ticket and retry once. After an unknown upload result, do not
